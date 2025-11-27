@@ -17,7 +17,13 @@ function LoginRequiredMessage() {
 
 
 function App() {
-  const [isLoggedIn, setIsLoggedIn] = useState(false);
+  // ✅ 초기값을 localStorage에서 바로 읽어옴
+  const [isLoggedIn, setIsLoggedIn] = useState(() => {
+    const memberCode = localStorage.getItem('memberCode');
+    return memberCode && memberCode !== 'undefined';
+  });
+
+
 
   return (
     <BrowserRouter>

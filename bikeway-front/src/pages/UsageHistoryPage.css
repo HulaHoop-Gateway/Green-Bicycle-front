@@ -176,3 +176,47 @@
   background-color: #e0f0ff;
   font-weight: 600;
 }
+
+/* 다크 모드일 때 테이블 스타일 */
+body.dark-mode .usage-table {
+  background: #121212; /* 전체 테이블 배경 */
+  border-color: #444;  /* 테두리도 어둡게 */
+}
+
+body.dark-mode .usage-table th {
+  color: #ffcc00; /* 헤더는 강조 색 */
+  background: #1e1e1e;
+}
+
+body.dark-mode .usage-table td {
+  color: #f0f0f0; /* 데이터 글씨 밝게 */
+  background: #1e1e1e; /* 셀 배경 어둡게 */
+}
+
+@media (prefers-color-scheme: dark) {
+  .usage-history-page {
+    background-color: #121212;
+    color: #f0f0f0;
+  }
+
+  .usage-table {
+    background: #121212;
+    border-color: #444;
+  }
+
+  .usage-table th {
+    color: #ffcc00;
+    background: #1e1e1e;
+  }
+
+  .usage-table td {
+    color: #f0f0f0 !important; /* ✅ 글씨 밝게 강제 */
+    background: #1e1e1e;
+  }
+
+  .page-title {
+    color: #ffcc00; /* ✅ 강조 색 (노란색) */
+    text-shadow: 0 0 8px rgba(255, 204, 0, 0.6); /* ✅ 살짝 빛나는 효과 */
+  }
+
+}
